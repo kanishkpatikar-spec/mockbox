@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MDM — Sign In</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="card">
+      <section class="panel panel--welcome">
+        <div class="panel__content">
+          <h1 class="panel__title">Welcome to MDM</h1>
+          <span class="panel__underline panel__underline--white"></span>
+          <p class="panel__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy
+            nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+          </p>
+          <button type="button" class="btn btn--ghost">Know More</button>
+        </div>
+        <div class="panel__ring" aria-hidden="true"></div>
+      </section>
+
+      <section class="panel panel--signin">
+        <div class="panel__content">
+          <h2 class="panel__title panel__title--dark">Signin</h2>
+          <span class="panel__underline panel__underline--blue"></span>
+
+          <form class="form" action="#" method="post">
+            <label class="form__field">
+              <span class="visually-hidden">Username</span>
+              <input type="text" name="username" placeholder="Enter Username ..." autocomplete="username" />
+            </label>
+
+            <label class="form__field">
+              <span class="visually-hidden">Password</span>
+              <input type="password" name="password" placeholder="Enter Password ..." autocomplete="current-password" />
+            </label>
+
+            <button type="submit" class="btn btn--primary">LOGIN</button>
+          </form>
+        </div>
+        <div class="panel__shape" aria-hidden="true"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
